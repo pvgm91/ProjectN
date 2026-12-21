@@ -1,1 +1,0 @@
-"""Conectores das lojas."""

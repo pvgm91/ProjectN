@@ -1,5 +1,4 @@
 # ProjectN
 
-Automações do Project N (projectn.com.br).
-
-- [`promos/`](promos/README.md): robô que acompanha preços de produtos do universo Nintendo e detecta ofertas para o grupo de promoções.
+Página pública do painel de ofertas do Project N (pasta `docs`, servida em promo.projectn.com.br).
+O código do robô fica num repositório privado.
